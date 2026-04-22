@@ -1,0 +1,5 @@
+Name: Juan , | Last Name: Dela Cruz, | Grade: 93, | Letter Grade: A, | Status: PASSED
+Name: Tanggol, | Last Name: Montenegro, | Grade: 95, | Letter Grade: A, | Status: PASSED
+Name: Kim  | Last Name: Jong | Grade: 74 | Letter Grade: D | Status: FAILED
+Name: Kimmy | Last Name: Dora | Grade: 86 | Letter Grade: B | Status: PASSED
+Name: Roberto | Last Name: Batumbakal | Grade: 79 | Letter Grade: C | Status: PASSED

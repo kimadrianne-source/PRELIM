@@ -1,0 +1,2 @@
+Product: Orange | Price: ₱200.00 | Category: Premium | Stock: 30 | Status: OK
+Product: Mango | Price: ₱150.00 | Category: Mid-Range | Stock: 20 | Status: OK
